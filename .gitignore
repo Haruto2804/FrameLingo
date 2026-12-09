@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.zip
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.session*
+*.pem
+*.key
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+graphify-out/
+/backup/

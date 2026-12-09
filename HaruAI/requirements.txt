@@ -1,0 +1,12 @@
+faster-whisper==1.2.1
+sherpa-onnx==2.0.1
+rapidocr-onnxruntime==1.4.4
+opencv-python==5.0.0.93
+edge-tts==7.3.1
+capcut-tts-api @ https://codeload.github.com/K07VN/capcut-tts-api/zip/7ab87fbd12cbafa60bea4a48903eddf42a939b07#sha256=9b00e3f6c1b0c4eab6703d6c76c7e0874a20effa33af175b1b7724fb944ec1d4
+yt-dlp[default]==2026.12.6; python_version >= "3.11"
+yt-dlp[default]==2026.10.21; python_version == "3.10"
+google-genai==2.33.0
+python-dotenv==1.2.4
+pyrogram==2.0.106
+requests==2.34.2

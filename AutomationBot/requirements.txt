@@ -1,0 +1,13 @@
+pyrogram==2.0.106
+tgcrypto==1.2.5
+python-dotenv==1.2.4
+google-genai==2.33.0
+playwright==1.62.0
+requests==2.34.2
+pillow==12.3.0
+google-api-python-client==2.202.0
+google-auth-oauthlib==1.5.0
+google-auth-httplib2==0.4.4
+aiohttp==3.14.3
+edge-tts==7.3.1
+

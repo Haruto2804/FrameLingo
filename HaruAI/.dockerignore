@@ -1,0 +1,10 @@
+**
+!requirements.txt
+!backend/package.json
+!backend/package-lock.json
+!backend/tsconfig.json
+!backend/src/**/*.ts
+!worker/**/*.py
+worker/test_*.py
+!worker/fonts/*.ttf
+!worker/fonts/licenses/*.txt

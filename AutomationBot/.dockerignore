@@ -1,0 +1,9 @@
+**
+!*.py
+test_*.py
+conftest.py
+!requirements.txt
+!fonts/*.ttf
+!fonts/licenses/*.txt
+!skills/**/SKILL.md
+!data/voices.json

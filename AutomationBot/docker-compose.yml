@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  automation-bot:
+    build: .
+    # Giữ quyền ghi dữ liệu cho bản cài VPS dùng bind mount thư mục dự án.
+    user: "0:0"
+    container_name: automation_bot
+    restart: unless-stopped
+    # Sử dụng network_mode: host để container dùng chung card mạng VPS, kết nối trực tiếp Tailscale IP (100.x.y.z)
+    network_mode: "host"
+    ipc: host
+    init: true
+    shm_size: '2gb'
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+      - AUTOMATIONBOT_DATA_DIR=/app
+

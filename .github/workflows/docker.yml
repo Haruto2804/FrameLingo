@@ -1,0 +1,23 @@
+name: Docker smoke test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: bash scripts/docker-smoke.sh
+      - if: failure()
+        run: docker compose -p dichvideo-smoke logs --no-color
+      - if: always()
+        run: docker compose -p dichvideo-smoke down --volumes

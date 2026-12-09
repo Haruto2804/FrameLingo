@@ -1,0 +1,60 @@
+name: dichvideo
+
+services:
+  haru-ai:
+    build:
+      context: ./HaruAI
+      args:
+        HARU_VIENEU: "${HARU_VIENEU:-0}"
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+    env_file:
+      - path: ./HaruAI/.env
+        required: false
+    environment:
+      HOST: 0.0.0.0
+      PORT: "4000"
+      TZ: "${TZ:-Asia/Ho_Chi_Minh}"
+    ports:
+      - "127.0.0.1:${HARUAI_PORT:-4000}:4000"
+    volumes:
+      - haru-data:/app/backend/data
+      - haru-media:/app/backend/public
+      - haru-cache:/var/lib/haru
+    security_opt:
+      - no-new-privileges:true
+
+  automation-bot:
+    build:
+      context: ./AutomationBot
+    depends_on:
+      haru-ai:
+        condition: service_healthy
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 30s
+    shm_size: "1gb"
+    env_file:
+      - path: ./AutomationBot/.env
+        required: false
+    environment:
+      HARUAI_API_URL: http://haru-ai:4000
+      HARUAI_REMOTE_ONLY: "1"
+      TZ: "${TZ:-Asia/Ho_Chi_Minh}"
+    volumes:
+      - bot-data:/var/lib/automationbot
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os; from runtime_health import read_health_marker; os.kill(read_health_marker()['pid'], 0)"]
+      interval: 20s
+      timeout: 5s
+      start_period: 45s
+      retries: 3
+
+volumes:
+  haru-data:
+  haru-media:
+  haru-cache:
+  bot-data:

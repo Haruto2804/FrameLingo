@@ -1,0 +1,365 @@
+{
+  "voices": [
+    {
+      "id": "vieneu_hai_dang",
+      "name": "Hải Đăng (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nam",
+      "description": "Giọng nam trầm ấm, truyền cảm xúc, tự nhiên 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_hai_dang.mp3",
+      "voiceId": "vieneu_hai_dang",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_mai_anh",
+      "name": "Mai Anh (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nữ",
+      "description": "Giọng nữ miền Bắc nhẹ nhàng, thanh thoát, trong trẻo 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_mai_anh.mp3",
+      "voiceId": "vieneu_mai_anh",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_ngoc_huyen",
+      "name": "Ngọc Huyền (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nữ",
+      "description": "Giọng nữ miền Bắc truyền cảm, ngọt ngào, cảm xúc sâu sắc 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_ngoc_huyen.mp3",
+      "voiceId": "vieneu_ngoc_huyen",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_ngoc_tran",
+      "name": "Ngọc Trân (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nữ",
+      "description": "Giọng nữ miền Nam nhẹ nhàng, trong trẻo, tự nhiên 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_ngoc_tran.mp3",
+      "voiceId": "vieneu_ngoc_tran",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_quang_son",
+      "name": "Quang Sơn (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nam",
+      "description": "Giọng nam miền Trung / Bắc đĩnh đạc, trầm ổn, uy lực 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_quang_son.mp3",
+      "voiceId": "vieneu_quang_son",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_thien_minh",
+      "name": "Thiện Minh (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nam",
+      "description": "Giọng nam trẻ trung, tự nhiên, hiện đại 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_thien_minh.mp3",
+      "voiceId": "vieneu_thien_minh",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_thien_tam_duc",
+      "name": "Thiền Tâm Đức (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nam",
+      "description": "Giọng nam truyền cảm, ấm áp, sâu sắc 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_thien_tam_duc.mp3",
+      "voiceId": "vieneu_thien_tam_duc",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_thuy_dung",
+      "name": "Thùy Dung (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nữ",
+      "description": "Giọng nữ dịu dàng, trong sáng, truyền cảm 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_thuy_dung.mp3",
+      "voiceId": "vieneu_thuy_dung",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_truc_ly",
+      "name": "Trúc Ly (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nữ",
+      "description": "Giọng nữ truyền cảm, ngọt ngào, ấm áp 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_truc_ly.mp3",
+      "voiceId": "vieneu_truc_ly",
+      "isBuiltin": true
+    },
+    {
+      "id": "vieneu_adam_bua",
+      "name": "Adam bựa (VieNeu)",
+      "provider": "vieneu",
+      "gender": "Nam",
+      "description": "Giọng nam tấu hài, dí dỏm, độc lạ 48kHz (VieNeu Local AI)",
+      "preview_file": "preview_vieneu_adam_bua.mp3",
+      "voiceId": "vieneu_adam_bua",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_review_phim",
+      "name": "Review Phim new (Hot Drama Viral)",
+      "provider": "capcut",
+      "gender": "Nữ",
+      "description": "Giọng review phim kịch tính cực cuốn, hot nhất TikTok (CapCut ByteDance)",
+      "preview_file": "preview_capcut_review_phim.mp3",
+      "voiceId": "multi_female_richgirl_uranus_bigtts",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_review_phim_3",
+      "name": "Review Phim 3 (Kịch tính gay cấn)",
+      "provider": "capcut",
+      "gender": "Nữ",
+      "description": "Giọng nữ review phim gay cấn, lôi cuốn dồn dập (CapCut)",
+      "preview_file": "preview_capcut_review_phim_3.mp3",
+      "voiceId": "multi_female_daqi_uranus_bigtts",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_tu_tin",
+      "name": "Thanh Niên Tự Tin (TikTok Nam)",
+      "provider": "capcut",
+      "gender": "Nam",
+      "description": "Giọng nam hiện đại, tự nhiên, phóng khoáng (CapCut ByteDance)",
+      "preview_file": "preview_capcut_tu_tin.mp3",
+      "voiceId": "BV075_streaming",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_hoat_ngon",
+      "name": "Cô Gái Hoạt Ngôn (TikTok Nữ)",
+      "provider": "capcut",
+      "gender": "Nữ",
+      "description": "Giọng nữ TikTok năng động, tươi tắn, hoạt bát (CapCut ByteDance)",
+      "preview_file": "preview_capcut_hoat_ngon.mp3",
+      "voiceId": "BV074_streaming",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_nam_tram",
+      "name": "Giọng Nam Trầm (Điện ảnh / Bí ẩn)",
+      "provider": "capcut",
+      "gender": "Nam",
+      "description": "Giọng nam trầm ấm điện ảnh, bí ẩn, cuốn hút (CapCut)",
+      "preview_file": "preview_capcut_nam_tram.mp3",
+      "voiceId": "multi_male_felipe_uranus_bigtts",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_nho_ngot_ngao",
+      "name": "Nhỏ Ngọt Ngào (Cute / Dễ thương)",
+      "provider": "capcut",
+      "gender": "Nữ",
+      "description": "Giọng nữ ngọt ngào, cute, đáng yêu (CapCut)",
+      "preview_file": "preview_capcut_nho_ngot_ngao.mp3",
+      "voiceId": "BV421_vivn_streaming",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_ban_tin",
+      "name": "Bản Tin Nữ (Thời sự chuyên nghiệp)",
+      "provider": "capcut",
+      "gender": "Nữ",
+      "description": "Giọng nữ thời sự chuẩn truyền hình, rõ ràng, đĩnh đạc (CapCut)",
+      "preview_file": "preview_capcut_ban_tin.mp3",
+      "voiceId": "multi_female_sisi_uranus_bigtts",
+      "isBuiltin": true
+    },
+    {
+      "id": "capcut_ban_mai",
+      "name": "Ban Mai (Tươi sáng truyền cảm)",
+      "provider": "capcut",
+      "gender": "Nữ",
+      "description": "Giọng nữ tươi sáng, giàu năng lượng tích cực (CapCut)",
+      "preview_file": "preview_capcut_ban_mai.mp3",
+      "voiceId": "multi_female_yangguangnv_uranus_bigtts",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_baluc",
+      "name": "Bá Lực (ElevenLabs Thuần Việt)",
+      "provider": "elevenlabs",
+      "gender": "Nam",
+      "description": "Giọng nam tiếng Việt tự nhiên, trầm ấm điện ảnh (ElevenLabs)",
+      "preview_file": "preview_el_baluc.mp3",
+      "voiceId": "KJmTHSk3TjHp87WObL98",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_giang",
+      "name": "Giang (ElevenLabs Thuần Việt)",
+      "provider": "elevenlabs",
+      "gender": "Nữ",
+      "description": "Giọng nữ tiếng Việt truyền cảm, dịu dàng (ElevenLabs)",
+      "preview_file": "preview_el_giang.mp3",
+      "voiceId": "f5q6kePPoQAjCPYG6moa",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_trantes",
+      "name": "Tran Tes (ElevenLabs Thuần Việt)",
+      "provider": "elevenlabs",
+      "gender": "Nam",
+      "description": "Giọng nam tiếng Việt đĩnh đạc, hiện đại (ElevenLabs)",
+      "preview_file": "preview_el_baluc.mp3",
+      "voiceId": "O23Cqi4uAGNdt3mzZNEx",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_oanh",
+      "name": "Oanh (ElevenLabs Thuần Việt)",
+      "provider": "elevenlabs",
+      "gender": "Nữ",
+      "description": "Giọng nữ tiếng Việt ngọt ngào, cảm xúc (ElevenLabs)",
+      "preview_file": "preview_el_giang.mp3",
+      "voiceId": "xeRzNgA5BGMAmllSnOuF",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_tham",
+      "name": "Thắm (ElevenLabs Thuần Việt)",
+      "provider": "elevenlabs",
+      "gender": "Nữ",
+      "description": "Giọng nữ tiếng Việt sâu lắng, tự sự (ElevenLabs)",
+      "preview_file": "preview_el_giang.mp3",
+      "voiceId": "0ggMuQ1r9f9jqBu50nJn",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_yuna",
+      "name": "Yuna (ElevenLabs Thuần Việt)",
+      "provider": "elevenlabs",
+      "gender": "Nữ",
+      "description": "Giọng nữ tiếng Việt trẻ trung, năng động (ElevenLabs)",
+      "preview_file": "preview_el_alice.mp3",
+      "voiceId": "aHC3XZOMg3HZuXVYK6hy",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_manbo",
+      "name": "Manbo (ElevenLabs)",
+      "provider": "elevenlabs",
+      "gender": "Nam",
+      "description": "Giọng đọc review phim đặc trưng (ElevenLabs)",
+      "preview_file": "preview_el_manbo.mp3",
+      "voiceId": "NIze0SMhXMGPF6MCm7q0",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_sarah",
+      "name": "Sarah (ElevenLabs)",
+      "provider": "elevenlabs",
+      "gender": "Nữ",
+      "description": "Giọng nữ kịch tính, phong cách Hollywood (ElevenLabs)",
+      "preview_file": "preview_el_sarah.mp3",
+      "voiceId": "EXAVITQu4vr4xnSDxMaL",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_george",
+      "name": "George (ElevenLabs)",
+      "provider": "elevenlabs",
+      "gender": "Nam",
+      "description": "Giọng nam trầm điện ảnh cổ điển (ElevenLabs)",
+      "preview_file": "preview_el_george.mp3",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_liam",
+      "name": "Liam (ElevenLabs)",
+      "provider": "elevenlabs",
+      "gender": "Nam",
+      "description": "Giọng nam hiện đại, tự nhiên (ElevenLabs)",
+      "preview_file": "preview_el_liam.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "isBuiltin": true
+    },
+    {
+      "id": "el_alice",
+      "name": "Alice (ElevenLabs)",
+      "provider": "elevenlabs",
+      "gender": "Nữ",
+      "description": "Giọng nữ ngọt ngào, thanh lịch (ElevenLabs)",
+      "preview_file": "preview_el_alice.mp3",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "isBuiltin": true
+    },
+    {
+      "id": "vi-VN-NamMinhNeural",
+      "name": "Nam Minh (Edge-TTS)",
+      "provider": "edge-tts",
+      "gender": "Nam",
+      "description": "Giọng nam trầm ấm, đĩnh đạc chuẩn truyền hình VTV (Edge-TTS)",
+      "preview_file": "preview_vi-VN-NamMinhNeural.mp3",
+      "voiceId": "vi-VN-NamMinhNeural",
+      "isBuiltin": true
+    },
+    {
+      "id": "vi-VN-HoaiMyNeural",
+      "name": "Hoài My (Edge-TTS)",
+      "provider": "edge-tts",
+      "gender": "Nữ",
+      "description": "Giọng nữ nhẹ nhàng, truyền cảm chuẩn phát thanh (Edge-TTS)",
+      "preview_file": "preview_vi-VN-HoaiMyNeural.mp3",
+      "voiceId": "vi-VN-HoaiMyNeural",
+      "isBuiltin": true
+    },
+    {
+      "id": "gemini_aoede",
+      "name": "Aoede (Gemini Studio)",
+      "provider": "gemini",
+      "gender": "Nữ",
+      "description": "Giọng nữ Studio AI sâu lắng, ấm áp (Google 24kHz HD)",
+      "preview_file": "preview_gemini_aoede.mp3",
+      "voiceId": "Aoede",
+      "isBuiltin": true
+    },
+    {
+      "id": "gemini_kore",
+      "name": "Kore (Gemini Studio)",
+      "provider": "gemini",
+      "gender": "Nữ",
+      "description": "Giọng nữ dịu dàng, thanh thoát (Google 24kHz HD)",
+      "preview_file": "preview_gemini_kore.mp3",
+      "voiceId": "Kore",
+      "isBuiltin": true
+    },
+    {
+      "id": "gemini_puck",
+      "name": "Puck (Gemini Studio)",
+      "provider": "gemini",
+      "gender": "Nam",
+      "description": "Giọng nam sinh động, hóm hỉnh (Google 24kHz HD)",
+      "preview_file": "preview_gemini_puck.mp3",
+      "voiceId": "Puck",
+      "isBuiltin": true
+    },
+    {
+      "id": "gemini_charon",
+      "name": "Charon (Gemini Studio)",
+      "provider": "gemini",
+      "gender": "Nam",
+      "description": "Giọng nam trầm, dứt khoát (Google 24kHz HD)",
+      "preview_file": "preview_gemini_charon.mp3",
+      "voiceId": "Charon",
+      "isBuiltin": true
+    },
+    {
+      "id": "gemini_fenrir",
+      "name": "Fenrir (Gemini Studio)",
+      "provider": "gemini",
+      "gender": "Nam",
+      "description": "Giọng nam mạnh mẽ, uy lực (Google 24kHz HD)",
+      "preview_file": "preview_gemini_fenrir.mp3",
+      "voiceId": "Fenrir",
+      "isBuiltin": true
+    }
+  ],
+  "activeVoiceId": "capcut_review_phim"
+}
